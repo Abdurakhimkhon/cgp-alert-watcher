@@ -1,11 +1,5 @@
 {
- "fingerprint": "ffcbac848e7ded3d629af11684a5c52d1b08d6a75bd0b7170ade19865c841035",
- "signals": [
-  "/register отвечает 500 (раньше 404)",
-  "/signup отвечает 500 (раньше 404)",
-  "/register.php отвечает 500 (раньше 404)",
-  "/apply отвечает 500 (раньше 404)",
-  "/invite отвечает 500 (раньше 404)"
- ],
+ "fingerprint": "",
+ "signals": [],
  "month": "2026-12"
 }
